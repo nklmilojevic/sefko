@@ -20,7 +20,7 @@ buildGoModule {
     ];
   };
 
-  vendorHash = "sha256-VXTOJ+WoXabBnwFmcmi9zJagfZoOoFdIaKowkyDLljw=";
+  vendorHash = "sha256-gFVSFUTW6+2qCHje3+buuXyxKDTCkdF9HXNStqQhwlM=";
 
   env.CGO_ENABLED = "1";
 
